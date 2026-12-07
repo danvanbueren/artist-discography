@@ -20,7 +20,7 @@
     "@mui/material-nextjs": "^9.3.0",
     "@mui/x-date-pickers": "^9.11.0",
     "dayjs": "^1.11.23",
-    "next": "16.4.6",
+    "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
